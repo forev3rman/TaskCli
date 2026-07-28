@@ -120,4 +120,5 @@ Example `tasks.json`:
 - No support for Unicode escape sequences (`\uXXXX`) in the JSON parser —
   not needed for typical task descriptions.
 - Single-user, local file storage only (no concurrent access handling).
+
 https://roadmap.sh/projects/task-tracker
